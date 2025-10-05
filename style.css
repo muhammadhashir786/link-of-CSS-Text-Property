@@ -1,0 +1,88 @@
+body {
+  background-color: black;
+}
+
+h1 {
+  color: red;
+  font-family: "Bebas Neue", sans-serif;
+  font-family: "Nosifer", sans-serif;
+  font-size: 5vw;
+  font-style: italic;
+  font-style: normal;
+  /* font-weight: 300; */
+  /* font-variant: small-caps; */
+
+  text-align: center;
+  text-shadow: 6px 6px 12px #2200ff;
+  text-shadow: 6px 6px 12px #cacaca;
+
+  /* 
+  opacity 
+
+  #cacaca
+  #0000ffa8
+  #ff000091
+  #b51c1cc9
+  #b51c1cc7
+  */
+
+  color: #ff000091;
+  text-shadow: 6px 6px 12px #b51c1cc9;
+
+  /* text-decoration: line-through 8px; */
+
+  margin: 0px;
+  margin-top: 45px;
+  margin-bottom: 30px;
+
+/* 
+shadow::    #cacaca  
+color:  #ffd200 #ffd200 
+OPACITY::  #0019ff8f    #ff000091
+*/
+
+}
+
+.hello {
+  color: bisque;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 100px;
+  font-style: italic;
+  /* font-weight: 300; */
+  /* font-variant: small-caps; */
+
+  text-align: center;
+  text-shadow: 6px 6px 12px #2200ff;
+
+  text-decoration: line-through 8px;
+
+  margin: 0px;
+  margin-bottom: 70px;
+}
+
+.name {
+  color: #39ff00;
+  /* #ffd200 */
+  /* #39ff00 */
+  
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 65px;
+  font-style: normal;
+  font-style: italic;
+
+  letter-spacing: 0.5rem;
+  word-spacing: 2em;
+
+  text-align: center;
+  text-shadow: 18px 18px 0px #f9c3e7e8;
+/* #00ff10e8 */
+/* #0707ffe8 */
+/* #f9c3e7e8 */
+
+  text-decoration: underline overline wavy;
+
+  margin: 0px;
+  margin-top: 10px;
+}
+
+
