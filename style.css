@@ -85,4 +85,49 @@ OPACITY::  #0019ff8f    #ff000091
   margin-top: 10px;
 }
 
+/* style 1 */
+
+/* .work {
+  color: bisque;
+  color: white;
+
+  font-size: 130px;
+  font-family: "Bebas Neue", sans-serif;
+  font-style: normal;
+  
+  text-align: center;
+  
+  margin-top: 65px;
+  
+  text-shadow: 6px 6px 10px #ff0000;
+  text-shadow: 6px 6px 10px #003cffe8;
+  text-shadow: 6px 6px 10px #ff00aae8;
+  text-shadow: 10px 10px 22px #ff00aae8;
+
+  text-decoration: line-through wavy 10px;
+
+}      */
+
+/* style 2 */
+
+.work {
+  color: bisque;
+  font-size: 130px;
+  font-family: "Bebas Neue", sans-serif;
+  font-style: normal;
+  
+  text-align: center;
+  
+  /* letter-spacing: 2rem; */
+  
+  /* text-shadow: x-axis y-axis blurr color; */
+  /* text-shadow: 6px 6px 3px #ff00aae8;
+  text-shadow: 6px 6px 3px #ff0000; 
+  text-shadow: 6px 6px 5px #003cffe8; 
+
+  /* text-decoration: Type of Line Color Style Size; */
+  text-decoration: line-through wavy 10px black;
+  margin-top: 65px;
+
+}
 
